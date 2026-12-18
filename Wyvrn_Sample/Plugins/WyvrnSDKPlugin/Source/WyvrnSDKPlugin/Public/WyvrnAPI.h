@@ -19,7 +19,8 @@ namespace WyvrnSDK
 	void LogError(const wchar_t *text, ...);
 	/* End of setup log mechanism */
 
-	class WyvrnAPI
+	// Exported so game modules can call WyvrnAPI directly from C++ (otherwise unresolved externals in modular/editor builds)
+	class WYVRNSDKPLUGIN_API WyvrnAPI
 	{
 	public:
 
